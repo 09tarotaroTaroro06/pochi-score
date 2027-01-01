@@ -1,6 +1,6 @@
 {
   "name": "ぽちぽち少年野球速報",
-  "short_name": "ぼち速",
+  "short_name": "ぽち速",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
