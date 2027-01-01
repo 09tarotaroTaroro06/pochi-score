@@ -1,4 +1,4 @@
-const CACHE_NAME = 'baseball-scorer-v21-p2';
+const CACHE_NAME = 'baseball-scorer-v21-p3';
 const PRECACHE_URLS = [
   './',
   './index.html',
