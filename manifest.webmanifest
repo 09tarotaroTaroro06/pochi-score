@@ -1,6 +1,6 @@
 {
-  "name": "ベースボールスコアラー",
-  "short_name": "スコアラー",
+  "name": "ぽちぽち少年野球速報",
+  "short_name": "ぼち速",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
